@@ -32,7 +32,7 @@ namespace Jans {
     iat?: Long,
     iss?: TrustedIssuer,
     jti?: String,
-    nf?: Long,
+    nbf?: __cedar::String,
     scope?: Set<String>,
     token_type?: String,
     validated_at?: Long
