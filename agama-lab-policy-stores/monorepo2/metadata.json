@@ -1,0 +1,12 @@
+{
+    "policy_store_spec_version": 2,
+    "cedar_version": "4.9.0",
+    "policy_store": {
+        "id": "af95622fd15ac7fb0a28a6cfe69a928b9d4ba3f79845",
+        "name": "monorepo2",
+        "description": "",
+        "version": "0.0.0",
+        "created_date": "2026-12-04T03:23:17.527015+00:00",
+        "updated_date": "2026-12-04T03:23:17.527015+00:00"
+    }
+}
